@@ -1,0 +1,2 @@
+C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\release\emcc-props.json
+C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\release\web.config

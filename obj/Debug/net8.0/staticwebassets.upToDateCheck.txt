@@ -1,0 +1,5 @@
+wwwroot\css\app.css
+wwwroot\docs\JuanEnriqueRealpe.CoverLetter.pdf
+wwwroot\docs\JuanEnriqueRealpe.DeveloperFullStack.ES.pdf
+wwwroot\images\PerfilFoto-JuanRealpe.png
+wwwroot\index.html
