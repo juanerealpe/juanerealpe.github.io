@@ -2,10 +2,10 @@
   "version": 4,
   "targets": {
     "net8.0": {
-      "Microsoft.AspNetCore.Authorization/8.0.31": {
+      "Microsoft.AspNetCore.Authorization/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Metadata": "8.0.31",
+          "Microsoft.AspNetCore.Metadata": "8.0.34",
           "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
           "Microsoft.Extensions.Options": "8.0.2"
         },
@@ -20,11 +20,11 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Components/8.0.31": {
+      "Microsoft.AspNetCore.Components/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Authorization": "8.0.31",
-          "Microsoft.AspNetCore.Components.Analyzers": "8.0.31"
+          "Microsoft.AspNetCore.Authorization": "8.0.34",
+          "Microsoft.AspNetCore.Components.Analyzers": "8.0.34"
         },
         "compile": {
           "lib/net8.0/Microsoft.AspNetCore.Components.dll": {
@@ -37,16 +37,16 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Components.Analyzers/8.0.31": {
+      "Microsoft.AspNetCore.Components.Analyzers/8.0.34": {
         "type": "package",
         "build": {
           "buildTransitive/netstandard2.0/Microsoft.AspNetCore.Components.Analyzers.targets": {}
         }
       },
-      "Microsoft.AspNetCore.Components.Forms/8.0.31": {
+      "Microsoft.AspNetCore.Components.Forms/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Components": "8.0.31"
+          "Microsoft.AspNetCore.Components": "8.0.34"
         },
         "compile": {
           "lib/net8.0/Microsoft.AspNetCore.Components.Forms.dll": {
@@ -59,14 +59,14 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Components.Web/8.0.31": {
+      "Microsoft.AspNetCore.Components.Web/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Components": "8.0.31",
-          "Microsoft.AspNetCore.Components.Forms": "8.0.31",
+          "Microsoft.AspNetCore.Components": "8.0.34",
+          "Microsoft.AspNetCore.Components.Forms": "8.0.34",
           "Microsoft.Extensions.DependencyInjection": "8.0.1",
           "Microsoft.Extensions.Primitives": "8.0.0",
-          "Microsoft.JSInterop": "8.0.31",
+          "Microsoft.JSInterop": "8.0.34",
           "System.IO.Pipelines": "8.0.0"
         },
         "compile": {
@@ -80,14 +80,14 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Components.WebAssembly/8.0.31": {
+      "Microsoft.AspNetCore.Components.WebAssembly/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Components.Web": "8.0.31",
+          "Microsoft.AspNetCore.Components.Web": "8.0.34",
           "Microsoft.Extensions.Configuration.Binder": "8.0.2",
           "Microsoft.Extensions.Configuration.Json": "8.0.1",
           "Microsoft.Extensions.Logging": "8.0.1",
-          "Microsoft.JSInterop.WebAssembly": "8.0.31"
+          "Microsoft.JSInterop.WebAssembly": "8.0.34"
         },
         "compile": {
           "lib/net8.0/Microsoft.AspNetCore.Components.WebAssembly.dll": {
@@ -103,13 +103,13 @@
           "build/net8.0/Microsoft.AspNetCore.Components.WebAssembly.props": {}
         }
       },
-      "Microsoft.AspNetCore.Components.WebAssembly.DevServer/8.0.31": {
+      "Microsoft.AspNetCore.Components.WebAssembly.DevServer/8.0.34": {
         "type": "package",
         "build": {
           "build/Microsoft.AspNetCore.Components.WebAssembly.DevServer.targets": {}
         }
       },
-      "Microsoft.AspNetCore.Metadata/8.0.31": {
+      "Microsoft.AspNetCore.Metadata/8.0.34": {
         "type": "package",
         "compile": {
           "lib/net8.0/Microsoft.AspNetCore.Metadata.dll": {
@@ -392,7 +392,7 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
-      "Microsoft.JSInterop/8.0.31": {
+      "Microsoft.JSInterop/8.0.34": {
         "type": "package",
         "compile": {
           "lib/net8.0/Microsoft.JSInterop.dll": {
@@ -405,10 +405,10 @@
           }
         }
       },
-      "Microsoft.JSInterop.WebAssembly/8.0.31": {
+      "Microsoft.JSInterop.WebAssembly/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.JSInterop": "8.0.31"
+          "Microsoft.JSInterop": "8.0.34"
         },
         "compile": {
           "lib/net8.0/Microsoft.JSInterop.WebAssembly.dll": {
@@ -421,13 +421,13 @@
           }
         }
       },
-      "Microsoft.NET.ILLink.Tasks/8.0.31": {
+      "Microsoft.NET.ILLink.Tasks/8.0.32": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
         }
       },
-      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.12": {
+      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.13": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.props": {},
@@ -452,10 +452,10 @@
       }
     },
     "net8.0/browser-wasm": {
-      "Microsoft.AspNetCore.Authorization/8.0.31": {
+      "Microsoft.AspNetCore.Authorization/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Metadata": "8.0.31",
+          "Microsoft.AspNetCore.Metadata": "8.0.34",
           "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
           "Microsoft.Extensions.Options": "8.0.2"
         },
@@ -470,11 +470,11 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Components/8.0.31": {
+      "Microsoft.AspNetCore.Components/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Authorization": "8.0.31",
-          "Microsoft.AspNetCore.Components.Analyzers": "8.0.31"
+          "Microsoft.AspNetCore.Authorization": "8.0.34",
+          "Microsoft.AspNetCore.Components.Analyzers": "8.0.34"
         },
         "compile": {
           "lib/net8.0/Microsoft.AspNetCore.Components.dll": {
@@ -487,16 +487,16 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Components.Analyzers/8.0.31": {
+      "Microsoft.AspNetCore.Components.Analyzers/8.0.34": {
         "type": "package",
         "build": {
           "buildTransitive/netstandard2.0/Microsoft.AspNetCore.Components.Analyzers.targets": {}
         }
       },
-      "Microsoft.AspNetCore.Components.Forms/8.0.31": {
+      "Microsoft.AspNetCore.Components.Forms/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Components": "8.0.31"
+          "Microsoft.AspNetCore.Components": "8.0.34"
         },
         "compile": {
           "lib/net8.0/Microsoft.AspNetCore.Components.Forms.dll": {
@@ -509,14 +509,14 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Components.Web/8.0.31": {
+      "Microsoft.AspNetCore.Components.Web/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Components": "8.0.31",
-          "Microsoft.AspNetCore.Components.Forms": "8.0.31",
+          "Microsoft.AspNetCore.Components": "8.0.34",
+          "Microsoft.AspNetCore.Components.Forms": "8.0.34",
           "Microsoft.Extensions.DependencyInjection": "8.0.1",
           "Microsoft.Extensions.Primitives": "8.0.0",
-          "Microsoft.JSInterop": "8.0.31",
+          "Microsoft.JSInterop": "8.0.34",
           "System.IO.Pipelines": "8.0.0"
         },
         "compile": {
@@ -530,14 +530,14 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Components.WebAssembly/8.0.31": {
+      "Microsoft.AspNetCore.Components.WebAssembly/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Components.Web": "8.0.31",
+          "Microsoft.AspNetCore.Components.Web": "8.0.34",
           "Microsoft.Extensions.Configuration.Binder": "8.0.2",
           "Microsoft.Extensions.Configuration.Json": "8.0.1",
           "Microsoft.Extensions.Logging": "8.0.1",
-          "Microsoft.JSInterop.WebAssembly": "8.0.31"
+          "Microsoft.JSInterop.WebAssembly": "8.0.34"
         },
         "compile": {
           "lib/net8.0/Microsoft.AspNetCore.Components.WebAssembly.dll": {
@@ -553,13 +553,13 @@
           "build/net8.0/Microsoft.AspNetCore.Components.WebAssembly.props": {}
         }
       },
-      "Microsoft.AspNetCore.Components.WebAssembly.DevServer/8.0.31": {
+      "Microsoft.AspNetCore.Components.WebAssembly.DevServer/8.0.34": {
         "type": "package",
         "build": {
           "build/Microsoft.AspNetCore.Components.WebAssembly.DevServer.targets": {}
         }
       },
-      "Microsoft.AspNetCore.Metadata/8.0.31": {
+      "Microsoft.AspNetCore.Metadata/8.0.34": {
         "type": "package",
         "compile": {
           "lib/net8.0/Microsoft.AspNetCore.Metadata.dll": {
@@ -842,7 +842,7 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
-      "Microsoft.JSInterop/8.0.31": {
+      "Microsoft.JSInterop/8.0.34": {
         "type": "package",
         "compile": {
           "lib/net8.0/Microsoft.JSInterop.dll": {
@@ -855,10 +855,10 @@
           }
         }
       },
-      "Microsoft.JSInterop.WebAssembly/8.0.31": {
+      "Microsoft.JSInterop.WebAssembly/8.0.34": {
         "type": "package",
         "dependencies": {
-          "Microsoft.JSInterop": "8.0.31"
+          "Microsoft.JSInterop": "8.0.34"
         },
         "compile": {
           "lib/net8.0/Microsoft.JSInterop.WebAssembly.dll": {
@@ -871,13 +871,13 @@
           }
         }
       },
-      "Microsoft.NET.ILLink.Tasks/8.0.31": {
+      "Microsoft.NET.ILLink.Tasks/8.0.32": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
         }
       },
-      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.12": {
+      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.13": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.props": {},
@@ -903,10 +903,10 @@
     }
   },
   "libraries": {
-    "Microsoft.AspNetCore.Authorization/8.0.31": {
-      "sha512": "On74tYqRNmJIKaj9fz9Z31D+ERGu+Hdj9kbaLIDgENlhAKjKPTooczXgS7h7LnE5L9MMK2FcJeJjZvyQT4t7Sg==",
+    "Microsoft.AspNetCore.Authorization/8.0.34": {
+      "sha512": "fbhLTjORf7gXdcJMdkXkY33wDJWgcUG/emjrSR6dGhEdvowB2AROA6YGCCTJjFf64OeDP/QlzdAVryVRDsN9xA==",
       "type": "package",
-      "path": "microsoft.aspnetcore.authorization/8.0.31",
+      "path": "microsoft.aspnetcore.authorization/8.0.34",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -918,14 +918,14 @@
         "lib/net8.0/Microsoft.AspNetCore.Authorization.xml",
         "lib/netstandard2.0/Microsoft.AspNetCore.Authorization.dll",
         "lib/netstandard2.0/Microsoft.AspNetCore.Authorization.xml",
-        "microsoft.aspnetcore.authorization.8.0.31.nupkg.sha512",
+        "microsoft.aspnetcore.authorization.8.0.34.nupkg.sha512",
         "microsoft.aspnetcore.authorization.nuspec"
       ]
     },
-    "Microsoft.AspNetCore.Components/8.0.31": {
-      "sha512": "ybNJJrOCQm7RFsGYVaBFP/6q+PFlasaRMVblvnxUvvmNZ/IYPwpX2wVX21+1QyU8gmho9XC/4coJJBJJN89gQA==",
+    "Microsoft.AspNetCore.Components/8.0.34": {
+      "sha512": "7D4rKdMDG1PCbSYIqajN8bypTJk19roErwK4hu78FWvokW7oS7SvrC0LV9SOxbdWZUpJ6LKIr58apNeHx3GNHw==",
       "type": "package",
-      "path": "microsoft.aspnetcore.components/8.0.31",
+      "path": "microsoft.aspnetcore.components/8.0.34",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -933,14 +933,14 @@
         "THIRD-PARTY-NOTICES.txt",
         "lib/net8.0/Microsoft.AspNetCore.Components.dll",
         "lib/net8.0/Microsoft.AspNetCore.Components.xml",
-        "microsoft.aspnetcore.components.8.0.31.nupkg.sha512",
+        "microsoft.aspnetcore.components.8.0.34.nupkg.sha512",
         "microsoft.aspnetcore.components.nuspec"
       ]
     },
-    "Microsoft.AspNetCore.Components.Analyzers/8.0.31": {
-      "sha512": "z7ZucSag4lR/vKddqeZy+Negx63kp/2WgzrIkTIreXp/skTboFLAj4IopbcZxvxVjn/cu7TQXacL3Fr+0cyUkg==",
+    "Microsoft.AspNetCore.Components.Analyzers/8.0.34": {
+      "sha512": "bl55YLy7i6Fc2412TYklQP9MQnuuJ9mnxd5mhihpo9/F/E07iqkccYFxHVjx8+RPC82PPsROPXzO3N3e1xJH/g==",
       "type": "package",
-      "path": "microsoft.aspnetcore.components.analyzers/8.0.31",
+      "path": "microsoft.aspnetcore.components.analyzers/8.0.34",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -949,14 +949,14 @@
         "analyzers/dotnet/cs/Microsoft.AspNetCore.Components.Analyzers.dll",
         "build/netstandard2.0/Microsoft.AspNetCore.Components.Analyzers.targets",
         "buildTransitive/netstandard2.0/Microsoft.AspNetCore.Components.Analyzers.targets",
-        "microsoft.aspnetcore.components.analyzers.8.0.31.nupkg.sha512",
+        "microsoft.aspnetcore.components.analyzers.8.0.34.nupkg.sha512",
         "microsoft.aspnetcore.components.analyzers.nuspec"
       ]
     },
-    "Microsoft.AspNetCore.Components.Forms/8.0.31": {
-      "sha512": "Cfc54VmIA1L4g/3+Synhm/KVVsUtJtgPJPM0smP5kzi3Pc1xxkyFmIw1n3XqH/rbocPvwB6F1eB8tQBVs9HPSg==",
+    "Microsoft.AspNetCore.Components.Forms/8.0.34": {
+      "sha512": "L/2r6BGxku65ZNBvcfB7kP385fAEVdUmG2dbc0TlRPTD+RS2tHhHmvFgCLDnVI5qWmwgVXTRfw0w3W/Gq6tomg==",
       "type": "package",
-      "path": "microsoft.aspnetcore.components.forms/8.0.31",
+      "path": "microsoft.aspnetcore.components.forms/8.0.34",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -964,14 +964,14 @@
         "THIRD-PARTY-NOTICES.txt",
         "lib/net8.0/Microsoft.AspNetCore.Components.Forms.dll",
         "lib/net8.0/Microsoft.AspNetCore.Components.Forms.xml",
-        "microsoft.aspnetcore.components.forms.8.0.31.nupkg.sha512",
+        "microsoft.aspnetcore.components.forms.8.0.34.nupkg.sha512",
         "microsoft.aspnetcore.components.forms.nuspec"
       ]
     },
-    "Microsoft.AspNetCore.Components.Web/8.0.31": {
-      "sha512": "5khHtJfddxMU+VAufbuMldVRTdm0DW7O9bPdqXMpI7FNixeV5+d85dL5quWQkpa3ax4qGy+Bamz3y+LBwAeblw==",
+    "Microsoft.AspNetCore.Components.Web/8.0.34": {
+      "sha512": "qfRk+JchjjxeKZddAOZ8mtvGqXpV+gfRBbEibvHmCDI1RZ9EmebZc1Fzrs9JJV3LQ6cJOndqWw9fVcsoM104BQ==",
       "type": "package",
-      "path": "microsoft.aspnetcore.components.web/8.0.31",
+      "path": "microsoft.aspnetcore.components.web/8.0.34",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -979,14 +979,14 @@
         "THIRD-PARTY-NOTICES.txt",
         "lib/net8.0/Microsoft.AspNetCore.Components.Web.dll",
         "lib/net8.0/Microsoft.AspNetCore.Components.Web.xml",
-        "microsoft.aspnetcore.components.web.8.0.31.nupkg.sha512",
+        "microsoft.aspnetcore.components.web.8.0.34.nupkg.sha512",
         "microsoft.aspnetcore.components.web.nuspec"
       ]
     },
-    "Microsoft.AspNetCore.Components.WebAssembly/8.0.31": {
-      "sha512": "J9fQJdb8yzmRSnFEtSmpaXFpRss24bLJPnQj9mqvGTqnp4kGV0akJf2w6eUDgpzJqINarD230exMqakiIcP6pg==",
+    "Microsoft.AspNetCore.Components.WebAssembly/8.0.34": {
+      "sha512": "Q4EZwjHjVZiHxETMIZnNIoDGjX1morN7eY6mHLIOE23T0w1kJ3gl7vmOkqjoH/1M/Mgm2xgwx33XCa5MLVyPjg==",
       "type": "package",
-      "path": "microsoft.aspnetcore.components.webassembly/8.0.31",
+      "path": "microsoft.aspnetcore.components.webassembly/8.0.34",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -996,14 +996,14 @@
         "build/net8.0/blazor.webassembly.js",
         "lib/net8.0/Microsoft.AspNetCore.Components.WebAssembly.dll",
         "lib/net8.0/Microsoft.AspNetCore.Components.WebAssembly.xml",
-        "microsoft.aspnetcore.components.webassembly.8.0.31.nupkg.sha512",
+        "microsoft.aspnetcore.components.webassembly.8.0.34.nupkg.sha512",
         "microsoft.aspnetcore.components.webassembly.nuspec"
       ]
     },
-    "Microsoft.AspNetCore.Components.WebAssembly.DevServer/8.0.31": {
-      "sha512": "KIo1krEU8QWWYEjSYzhkD1maWMBWQVGjQJz0zGmay9LTuyvq/JD5Tf36WZBJnV+3uUxTbRgGfhI1Z6yJ+h1euw==",
+    "Microsoft.AspNetCore.Components.WebAssembly.DevServer/8.0.34": {
+      "sha512": "1Bpzx4IygxQCVEpsuL1o0aXWjuSP6wutA5TQByi1F29osAqXxiKtjiug6RbrezvvPBXkrkw0L166M8jCmIPw+w==",
       "type": "package",
-      "path": "microsoft.aspnetcore.components.webassembly.devserver/8.0.31",
+      "path": "microsoft.aspnetcore.components.webassembly.devserver/8.0.34",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -1011,7 +1011,7 @@
         "Icon.png",
         "THIRD-PARTY-NOTICES.txt",
         "build/Microsoft.AspNetCore.Components.WebAssembly.DevServer.targets",
-        "microsoft.aspnetcore.components.webassembly.devserver.8.0.31.nupkg.sha512",
+        "microsoft.aspnetcore.components.webassembly.devserver.8.0.34.nupkg.sha512",
         "microsoft.aspnetcore.components.webassembly.devserver.nuspec",
         "tools/ARM64/aspnetcorev2_inprocess.dll",
         "tools/BlazorDebugProxy/BrowserDebugHost.dll",
@@ -1167,10 +1167,10 @@
         "tools/x86/aspnetcorev2_inprocess.dll"
       ]
     },
-    "Microsoft.AspNetCore.Metadata/8.0.31": {
-      "sha512": "w0OPyze1+PeL4888INJA1CU1jEWIdIfwESBY1sfQLMMb7Gl2T8aoBlSqliUtLL/jzkCaKqP8F/jQbcUBotqAEw==",
+    "Microsoft.AspNetCore.Metadata/8.0.34": {
+      "sha512": "uKyA3KoanU0FU4S697P5Cd99x4V1SbA//HT0YlctxJhFZGTQaEXbuF6Ys+riPUqB6Tpdphdp3Ee6Wwqls8DIPg==",
       "type": "package",
-      "path": "microsoft.aspnetcore.metadata/8.0.31",
+      "path": "microsoft.aspnetcore.metadata/8.0.34",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1182,7 +1182,7 @@
         "lib/net8.0/Microsoft.AspNetCore.Metadata.xml",
         "lib/netstandard2.0/Microsoft.AspNetCore.Metadata.dll",
         "lib/netstandard2.0/Microsoft.AspNetCore.Metadata.xml",
-        "microsoft.aspnetcore.metadata.8.0.31.nupkg.sha512",
+        "microsoft.aspnetcore.metadata.8.0.34.nupkg.sha512",
         "microsoft.aspnetcore.metadata.nuspec"
       ]
     },
@@ -1683,10 +1683,10 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Microsoft.JSInterop/8.0.31": {
-      "sha512": "eQVWMLVOsPie4/hFvG+aJti/buk1D4c8Bc8toE2gBNWJnaa7bVNQ60PDKObfbgXXWk9Psk+7tYAQ/ynqTyp7zw==",
+    "Microsoft.JSInterop/8.0.34": {
+      "sha512": "xH7+tBkNDmicSsX1CTcBXmBwgL5ecGb3bzd7ztOXsP5ZuNP4o15bJTAHp4s67CDj5c/EpAEzX12GxZlKKvJtvg==",
       "type": "package",
-      "path": "microsoft.jsinterop/8.0.31",
+      "path": "microsoft.jsinterop/8.0.34",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1694,14 +1694,14 @@
         "THIRD-PARTY-NOTICES.TXT",
         "lib/net8.0/Microsoft.JSInterop.dll",
         "lib/net8.0/Microsoft.JSInterop.xml",
-        "microsoft.jsinterop.8.0.31.nupkg.sha512",
+        "microsoft.jsinterop.8.0.34.nupkg.sha512",
         "microsoft.jsinterop.nuspec"
       ]
     },
-    "Microsoft.JSInterop.WebAssembly/8.0.31": {
-      "sha512": "tjpxF2iYfhC6A/mEAx9rF4iFG12gfujv1nuviIRL7YS8oB08aE+PzHlE5dcmCG+p7BnfDkJl7lME7xTutZ/GQQ==",
+    "Microsoft.JSInterop.WebAssembly/8.0.34": {
+      "sha512": "NTqJ9W8jW/EPqtoY/tiZBLbJXLcfpUTI1y2SBfJEDGfwE22Z/HLnXTblJOmw/z6ELXKVT+1PZCt34o94eQoaBA==",
       "type": "package",
-      "path": "microsoft.jsinterop.webassembly/8.0.31",
+      "path": "microsoft.jsinterop.webassembly/8.0.34",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1709,14 +1709,14 @@
         "THIRD-PARTY-NOTICES.txt",
         "lib/net8.0/Microsoft.JSInterop.WebAssembly.dll",
         "lib/net8.0/Microsoft.JSInterop.WebAssembly.xml",
-        "microsoft.jsinterop.webassembly.8.0.31.nupkg.sha512",
+        "microsoft.jsinterop.webassembly.8.0.34.nupkg.sha512",
         "microsoft.jsinterop.webassembly.nuspec"
       ]
     },
-    "Microsoft.NET.ILLink.Tasks/8.0.31": {
-      "sha512": "OJdAGATV2QoVWL11zlDLEluA06q8rK+cgZR47ohrO8V+Qj5z9dlvN7bG9/0e5t0IOe+yD8tREC0bpsEgDGrzIQ==",
+    "Microsoft.NET.ILLink.Tasks/8.0.32": {
+      "sha512": "FQXkG87JK9+SEbF6vRcWmevk0Pjqgehhz+9e1hHATDh7U8EvgmVQQcEUJTXj1IKi8VqLrdi/c1QHOpVjZcd9ng==",
       "type": "package",
-      "path": "microsoft.net.illink.tasks/8.0.31",
+      "path": "microsoft.net.illink.tasks/8.0.32",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -1730,7 +1730,7 @@
         "build/Microsoft.NET.ILLink.Analyzers.props",
         "build/Microsoft.NET.ILLink.Tasks.props",
         "build/Microsoft.NET.ILLink.targets",
-        "microsoft.net.illink.tasks.8.0.31.nupkg.sha512",
+        "microsoft.net.illink.tasks.8.0.32.nupkg.sha512",
         "microsoft.net.illink.tasks.nuspec",
         "tools/net472/ILLink.Tasks.dll",
         "tools/net472/ILLink.Tasks.dll.config",
@@ -1764,10 +1764,10 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.12": {
-      "sha512": "MIeBVeWkbKdggl3kmmIUnx8ZNEgjD2m1gTN/0W+TDRn6zcL1WZdq5hXhGQ0wjuSlw/8tvwwCg79PemfkJ3+5JA==",
+    "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.13": {
+      "sha512": "ubHnmRGy11HvoU/sIjtAWm4JOsqYcgvU+AKsWcebHo4vhi/qozAMMBCeN1URpdjwSdbUBzgD1spXak7oKOql7A==",
       "type": "package",
-      "path": "microsoft.net.sdk.webassembly.pack/10.0.12",
+      "path": "microsoft.net.sdk.webassembly.pack/10.0.13",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -1797,7 +1797,7 @@
         "build/Microsoft.NET.Sdk.WebAssembly.Pack.targets",
         "build/Wasm.web.config",
         "build/browser.runtimeconfig.template.json",
-        "microsoft.net.sdk.webassembly.pack.10.0.12.nupkg.sha512",
+        "microsoft.net.sdk.webassembly.pack.10.0.13.nupkg.sha512",
         "microsoft.net.sdk.webassembly.pack.nuspec",
         "tools/net10.0/Microsoft.NET.Sdk.WebAssembly.Pack.Tasks.dll",
         "tools/net10.0/Microsoft.NET.WebAssembly.Webcil.dll",
@@ -1839,8 +1839,8 @@
     "net8.0": [
       "Microsoft.AspNetCore.Components.WebAssembly >= 8.0.*",
       "Microsoft.AspNetCore.Components.WebAssembly.DevServer >= 8.0.*",
-      "Microsoft.NET.ILLink.Tasks >= 8.0.31",
-      "Microsoft.NET.Sdk.WebAssembly.Pack >= 10.0.12"
+      "Microsoft.NET.ILLink.Tasks >= 8.0.32",
+      "Microsoft.NET.Sdk.WebAssembly.Pack >= 10.0.13"
     ]
   },
   "packageFolders": {
@@ -1908,13 +1908,13 @@
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[8.0.31, )",
+            "version": "[8.0.32, )",
             "autoReferenced": true
           },
           "Microsoft.NET.Sdk.WebAssembly.Pack": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[10.0.12, )",
+            "version": "[10.0.13, )",
             "autoReferenced": true
           }
         },
@@ -1932,7 +1932,7 @@
         "downloadDependencies": [
           {
             "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
-            "version": "[8.0.31, 8.0.31]"
+            "version": "[8.0.32, 8.0.32]"
           }
         ],
         "frameworkReferences": {
@@ -1940,7 +1940,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402/PortableRuntimeIdentifierGraph.json"
       }
     },
     "runtimes": {

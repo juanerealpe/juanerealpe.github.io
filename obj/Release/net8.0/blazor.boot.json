@@ -1,15 +1,15 @@
 {
   "mainAssemblyName": "PortfolioWasm",
   "resources": {
-    "hash": "sha256-INT3bxU7lOYCKnpAwLzQcM4l5H0CTf8Kby8pSXyGDR0=",
+    "hash": "sha256-5lNc0zUTDCeixs99rTl7/S28TI/XvIlNZumkYQzMZIk=",
     "jsModuleNative": {
-      "dotnet.native.js": "sha256-9NoXeVUo4WNrEqrjAp/y3Yc8NmDcymQkzMGOIbIpGio="
+      "dotnet.native.js": "sha256-6mDkQm8wcqsePLieS1uDjmZJGTlxyzuaoKrjt7Rlztk="
     },
     "jsModuleRuntime": {
-      "dotnet.runtime.js": "sha256-qzVt86q0GKgDNek5+WFBz2hU8jGxI86YJeZmNGXj/qM="
+      "dotnet.runtime.js": "sha256-/ufyjqAhbAZHrYxFtFKyyZx5KOM7Nxnmq4cZrWMYk8I="
     },
     "wasmNative": {
-      "dotnet.native.wasm": "sha256-f6b8OMzPxZicfBuJQC7pY0XrqnffvHX76rqLeGpL7oI="
+      "dotnet.native.wasm": "sha256-qR9kvxpEvxj7TYOpJNt6rsgTn3ir9q+4nBKQBSHAgNM="
     },
     "icu": {
       "icudt_CJK.dat": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -18,12 +18,12 @@
     },
     "coreAssembly": {},
     "assembly": {
-      "Microsoft.AspNetCore.Authorization.wasm": "sha256-fBIewQx/IK8KejmMyEpg6W67AzXcZ1cOIJ4hl4zTNCE=",
-      "Microsoft.AspNetCore.Components.wasm": "sha256-tIgHkZV6a1urH6zucFYdJANW2on0e1DzwaR3jU5ks1k=",
-      "Microsoft.AspNetCore.Components.Forms.wasm": "sha256-wTJdUa6IPiQD4vy0nEOswSBc9+pvbAe1R+XeFi6BEfM=",
-      "Microsoft.AspNetCore.Components.Web.wasm": "sha256-fpXnAbWMyKLZdwlUl8Hf+x74pPo2TlhyjT+6ZuNaVDk=",
-      "Microsoft.AspNetCore.Components.WebAssembly.wasm": "sha256-AA5A8DtzFwr0szf4MVFmpJDSmXHb22wipZPe+nYp7Po=",
-      "Microsoft.AspNetCore.Metadata.wasm": "sha256-rE5Yw13zijYUuoNzMBvMQv0sCigcoQhHGeNcBm3QupA=",
+      "Microsoft.AspNetCore.Authorization.wasm": "sha256-GVsBTLAc7boOhRIa5QXMicoYQsY5pjLvZjPbH3BRSwo=",
+      "Microsoft.AspNetCore.Components.wasm": "sha256-kxkU4hhnl/DQZYXHoeRFX3cuIunvh4wu1J10pawfCWs=",
+      "Microsoft.AspNetCore.Components.Forms.wasm": "sha256-UXNCgGrfArbRstxdOVyIwoSpXSwcTxEdBcYMQz0eK8E=",
+      "Microsoft.AspNetCore.Components.Web.wasm": "sha256-GyiSN6/7/LUnb29KAZilJHEFP4pVAyDxjW3w4gn5WzM=",
+      "Microsoft.AspNetCore.Components.WebAssembly.wasm": "sha256-F75oIqm7E7YdKSMtxwcM/Wu7SzAxUgJTPMLT9L0ntho=",
+      "Microsoft.AspNetCore.Metadata.wasm": "sha256-fBfatlNwodKfRa2Y1EQVBmhJg1/fAoFapkkUzXPXKLE=",
       "Microsoft.Extensions.Configuration.wasm": "sha256-UDGEQR7J3WTfzYMgOzxVIBwFQtKEeJvO8UgrWagypdE=",
       "Microsoft.Extensions.Configuration.Abstractions.wasm": "sha256-yNdqbqDWGiJo943D7LPak5xryCBEsNH0wtdiuU1R9VE=",
       "Microsoft.Extensions.Configuration.Binder.wasm": "sha256-fNNlyyW44y8Gp6dvOtsvHoVNzpT8lrKmPleg5CDhRAo=",
@@ -38,8 +38,8 @@
       "Microsoft.Extensions.Logging.Abstractions.wasm": "sha256-uf1KJp0fVm0d3Bs2JFD1oxo857dVH+MA9AF/tlH5YEw=",
       "Microsoft.Extensions.Options.wasm": "sha256-5/m+yVFGRuY+N4jQnD+QETKH0AfhAsnVze5dJ5ogIVM=",
       "Microsoft.Extensions.Primitives.wasm": "sha256-pVrYOTfjb2ITls3LKIByW1t8jwOAWFhmkIVDewtJ1GE=",
-      "Microsoft.JSInterop.wasm": "sha256-jOjhvGpzLs/xa6Hw0F3zN+3t9oYWs3poGvVvSCLJ5Qc=",
-      "Microsoft.JSInterop.WebAssembly.wasm": "sha256-0UtDsY/vkLWpKYzlyhkBQO6XUp0qH+DUtOhdpbyCfmk=",
+      "Microsoft.JSInterop.wasm": "sha256-gOf9+Sh98Tajs6hvX7M1ghqR1f94NyKXTXPiiknK/mQ=",
+      "Microsoft.JSInterop.WebAssembly.wasm": "sha256-OaIVVHUP5DV/U39S9W40Rur6hd4VJZPxT419TtVMq5A=",
       "System.IO.Pipelines.wasm": "sha256-JqVBy6SV+3qk+IK3VJiyIDt9CsVk6b1/ytTXmrI4mTM=",
       "Microsoft.CSharp.wasm": "sha256-D6p0ZbakhJSUgv69eHEPyi2wF7BXxaZUrzgnjUztP5Y=",
       "Microsoft.VisualBasic.Core.wasm": "sha256-2A+UEdHS4T9DrbzknHnPRwG7U2dyxWxqjlkHSjVqX5s=",
@@ -209,10 +209,10 @@
       "mscorlib.wasm": "sha256-OmTGouRNx6WSUuId/voXk3BdmUBjMaPhBmzCV5Ou50U=",
       "netstandard.wasm": "sha256-F85o3B9rvmQY3Fqw2NA9m0s3ClnaV52mai+2TPXGYOQ=",
       "System.Private.CoreLib.wasm": "sha256-IG8eU8RA+sth9u5bXJUd+dGj2XuUViwhA9FS6a3GZOw=",
-      "PortfolioWasm.wasm": "sha256-MD8+9/FjXHcvsehbSP0F5j4YS9qDbBbW3eBma8h+yt0="
+      "PortfolioWasm.wasm": "sha256-TO+2TooyDo1KppvEjRnjxvwgQo/NiHRAmS1tstCENv4="
     },
     "pdb": {
-      "PortfolioWasm.pdb": "sha256-0iDRsViGfUoZTnZZ2pv7lfmRK5w/INlcHHU7N4JWm5E="
+      "PortfolioWasm.pdb": "sha256-pZ7BSnvhvAbMiZIqmPMgjKxgmpmNagIi9ncXMEqW+No="
     }
   },
   "cacheBootResources": true,

@@ -1,0 +1,260 @@
+@page "/"
+
+<PageTitle>Juan Enrique Realpe | Senior .NET Developer</PageTitle>
+
+<!-- Hero Section -->
+<!-- HERO SECTION CON FOTO DE PERFIL INTEGRADA -->
+<section class="min-h-[80vh] flex items-center justify-center bg-slate-900 text-white px-6 py-12">
+    <div class="max-w-6xl w-full grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+
+        <!-- Contenedor Izquierdo: Foto de Perfil con Efecto de Sombra y Borde -->
+        <div class="col-span-12 md:col-span-4 flex justify-center md:justify-start order-1 md:order-1">
+            <div class="relative w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80">
+                <!-- Efecto de gradiente de fondo sutil para resaltar la imagen -->
+                <div class="absolute inset-0 bg-gradient-to-tr from-cyan-500 to-blue-600 rounded-2xl transform rotate-3 scale-102 opacity-20 blur-sm"></div>
+
+                <!-- Tu foto de perfil real -->
+                <img src="images/PerfilFoto-JuanRealpe.png"
+                     alt="Juan Enrique Realpe C. - Senior .NET Developer"
+                     class="absolute inset-0 w-full h-full object-cover rounded-2xl border-2 border-slate-700 shadow-2xl transition duration-300 hover:scale-[1.02]" />
+            </div>
+        </div>
+
+        <!-- Contenedor Derecho: Textos de Presentación y Acciones -->
+        <div class="col-span-12 md:col-span-8 flex flex-col justify-center text-center md:text-left order-2 md:order-2 space-y-6">
+            <div class="space-y-2">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 text-xs font-mono mb-6 border border-teal-500/20">
+                    <span class="w-2 h-2 rounded-full bg-teal-400 animate-ping"></span> Available for Senior Technical Challenges
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-none">
+                    Juan Enrique Realpe C.
+                </h1>
+                <p class="text-xl sm:text-2xl font-medium text-slate-300">
+                    Senior Full Stack Developer & AI Engineer
+                </p>
+            </div>
+
+            <!-- Tu Eslogan Corporativo Principal -->
+            <p class="text-lg sm:text-xl text-slate-400 max-w-2xl font-light italic">
+                "Engineering Software Beyond Code — Transformando requerimientos complejos en arquitecturas escalables, limpias y gobernadas por IA."
+            </p>
+
+            <!-- Botones de Acción Inmediata (CTA) -->
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-4 pt-2">
+                <!-- 1. Ver Proyectos -->
+                <a href="#projects" class="px-6 py-3 bg-cyan-600 hover:bg-cyan-500 text-white font-medium rounded-xl shadow-lg transition duration-200">
+                    Ver Proyectos
+                </a>
+                <!-- 2. Download CV (Ubicado estratégicamente entre Proyectos y LinkedIn) -->
+                <a href="docs/JuanEnriqueRealpe.Developer.ES.pdf" download="Juan_Realpe_CV.pdf" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-cyan-400 font-medium rounded-xl border border-cyan-500/30 hover:border-cyan-500/60 shadow-md transition duration-200 flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://w3.org">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                    </svg>
+                    Download CV
+                </a>
+                <!-- 3. Download Presentación -->
+                <a href="docs/JuanEnriqueRealpe.CoverLetter.pdf" download="Juan_Realpe_Presentacion.pdf" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-cyan-400 font-medium rounded-xl border border-cyan-500/30 hover:border-cyan-500/60 shadow-md transition duration-200 flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://w3.org">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2zM14 11h.01M11 14h.01M14 14h.01"></path>
+                    </svg>
+                    Download Presentación
+                </a>
+                <!-- 4. LinkedIn -->
+                <a href="https://linkedin.com/in/jrealpec" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 font-medium rounded-xl border border-slate-700 transition duration-200">
+                    LinkedIn
+                </a>
+                <!-- 5. GitHub -->
+                <a href="https://github.com/juanerealpe" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 font-medium rounded-xl border border-slate-700 transition duration-200">
+                    GitHub
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-20 border-t border-gray-900 bg-[#070A12]/40">
+    <div class="max-w-4xl mx-auto px-4">
+        <h3 class="font-mono text-xs tracking-widest text-teal-400 uppercase mb-2">01. Perfil</h3>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-6">Engineering Software Beyond Code</h2>
+        <div class="text-gray-400 space-y-4 text-sm sm:text-base leading-relaxed">
+            <p>
+                Mi filosofía de desarrollo se centra en construir sistemas donde la calidad no sea una opción secundaria, sino una métrica embebida desde la concepción del código. Con un sólido trasfondo metodológico basado en la disciplina métrica de <strong>PSP (Personal Software Process)</strong>, garantizo software predecible, escalable y con tasas ínfimas de defectos en producción.
+            </p>
+            <p>
+                Poseo amplia experiencia liderando iniciativas técnicas complejas, modernizando ecosistemas legacy altamente acoplados y transformando requerimientos de negocio intrincados en arquitecturas modulares listas para entornos en la nube.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="py-20 border-t border-gray-900">
+    <div class="max-w-4xl mx-auto px-4">
+        <h3 class="font-mono text-xs tracking-widest text-teal-400 uppercase mb-2">02. Trayectoria</h3>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-12">Experiencia Profesional</h2>
+        
+        <div class="space-y-12 border-l-2 border-gray-800 ml-2 pl-6 relative">
+            <!-- Job 1 -->
+            <div class="relative">
+                <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-teal-500 border-4 border-[#0B0F19]"></div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 mb-3">
+                    <div>
+                        <h4 class="text-lg font-bold text-white">Desarrollador Fullstack .NET Senior</h4>
+                        <span class="text-sm text-teal-400 font-mono">TIGLOBAL SAS</span>
+                    </div>
+                    <span class="text-xs font-mono text-gray-500 bg-gray-900 px-2 py-1 rounded">Ene 2024 – Jun 2026</span>
+                </div>
+                <ul class="space-y-2 text-sm text-gray-400 list-disc list-inside">
+                    <li>Diseño, optimización y mantenimiento evolutivo de servicios Backend y APIs REST robustas bajo .NET Core, soportando directamente la arquitectura transaccional de la plataforma de gestión documental de misión crítica <span class="text-white font-medium">DOC4US©</span>.</li>
+                    <li>Erradicación de cuellos de botella críticos de rendimiento a nivel de base de datos y capas de servicios, optimizando sustancialmente los tiempos de respuesta del sistema y garantizando alta disponibilidad.</li>
+                    <li>Liderazgo activo en revisiones de código exhaustivas y mentoría metodológica a ingenieros mid y junior para transferir buenas prácticas de diseño arquitectónico.</li>
+                </ul>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="relative">
+                <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-gray-700 border-4 border-[#0B0F19]"></div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 mb-3">
+                    <div>
+                        <h4 class="text-lg font-bold text-white">Desarrollador Senior Backend .NET</h4>
+                        <span class="text-sm text-teal-400 font-mono">MAINSOFT SAS</span>
+                    </div>
+                    <span class="text-xs font-mono text-gray-500 bg-gray-900 px-2 py-1 rounded">Ago 2025 – May 2026</span>
+                </div>
+                <ul class="space-y-2 text-sm text-gray-400 list-disc list-inside">
+                    <li>Arquitectura e implementación llave en mano de soluciones corporativas Fullstack para portafolios de clientes corporativos de alto perfil utilizando el ecosistema moderno de .NET.</li>
+                    <li>Modelamiento riguroso de esquemas de bases de datos relacionales seguros con capas de persistencia altamente optimizadas mediante Entity Framework Core, asegurando la integridad transaccional de los datos de punta a punta.</li>
+                </ul>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="relative">
+                <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-gray-700 border-4 border-[#0B0F19]"></div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 mb-3">
+                    <div>
+                        <h4 class="text-lg font-bold text-white">Desarrollador Senior .NET</h4>
+                        <span class="text-sm text-teal-400 font-mono">TALYCAP GLOBAL</span>
+                    </div>
+                    <span class="text-xs font-mono text-gray-500 bg-gray-900 px-2 py-1 rounded">Feb 2025 – Abr 2025</span>
+                </div>
+                <ul class="space-y-2 text-sm text-gray-400 list-disc list-inside">
+                    <li>Concepción integral y despliegue del motor de Backend transaccional para el proyecto financiero core de la Universidad Externado de Colombia.</li>
+                    <li>Modernización estratégica de sistemas transaccionales Legacy acoplados hacia ecosistemas .NET modernos, reduciendo drásticamente la deuda técnica arquitectónica del cliente.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section (Nicolas Snider Inspired Layout with high-impact value propositions) -->
+<section id="projects" class="py-20 border-t border-gray-900 bg-[#070A12]/40">
+    <div class="max-w-4xl mx-auto px-4">
+        <h3 class="font-mono text-xs tracking-widest text-teal-400 uppercase mb-2">03. Portafolio</h3>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-4">Proyectos Destacados</h2>
+        <p class="text-gray-400 text-sm max-w-xl mb-12">Una fina selección de arquitecturas complejas y plataformas diseñadas bajo estándares rigurosos de ingeniería.</p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Project 1 -->
+            <div class="bg-[#0D1527] border border-gray-800/80 rounded-xl p-6 flex flex-col justify-between hover:border-teal-500/30 hover:-translate-y-1 transition-all duration-300">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-mono text-teal-400">Enterprise Platform</span>
+                        <div class="w-2 h-2 rounded-full bg-blue-400"></div>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-2">DOC4US© Core Engine</h4>
+                    <p class="text-gray-400 text-xs mb-4 leading-relaxed">
+                        Modernización y re-arquitectura del motor transaccional para la plataforma de gestión documental masiva corporativa, garantizando escalabilidad horizontal completa.
+                    </p>
+                    <h5 class="text-xs font-semibold text-gray-300 mb-2 font-mono uppercase tracking-wider">Key Architecture Features:</h5>
+                    <ul class="space-y-1 text-xs text-gray-400 font-mono mb-6 list-none pl-0">
+                        <li class="flex items-start gap-1"><span class="text-teal-400">▹</span> Implementación estricta de Clean Architecture & SOLID</li>
+                        <li class="flex items-start gap-1"><span class="text-teal-400">▹</span> Desacoplamiento de procesos masivos asíncronos</li>
+                        <li class="flex items-start gap-1"><span class="text-teal-400">▹</span> Optimización avanzada de índices y queries SQL Server</li>
+                    </ul>
+                </div>
+                <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-800 text-[10px] font-mono text-gray-400">
+                    <span class="bg-[#16223F] px-2 py-0.5 rounded">.NET Core</span>
+                    <span class="bg-[#16223F] px-2 py-0.5 rounded">EF Core</span>
+                    <span class="bg-[#16223F] px-2 py-0.5 rounded">SQL Server</span>
+                    <span class="bg-[#16223F] px-2 py-0.5 rounded">Web API</span>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="bg-[#0D1527] border border-gray-800/80 rounded-xl p-6 flex flex-col justify-between hover:border-teal-500/30 hover:-translate-y-1 transition-all duration-300">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-mono text-teal-400">AI Engineering</span>
+                        <div class="w-2 h-2 rounded-full bg-teal-400"></div>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-2">Spec-Driven Development Lab</h4>
+                    <p class="text-gray-400 text-xs mb-4 leading-relaxed">
+                        Entorno avanzado de orquestación inteligente orientado a la automatización del SDLC, vinculando especificaciones formales con asistentes autónomos de IA.
+                    </p>
+                    <h5 class="text-xs font-semibold text-gray-300 mb-2 font-mono uppercase tracking-wider">Key Architecture Features:</h5>
+                    <ul class="space-y-1 text-xs text-gray-400 font-mono mb-6 list-none pl-0">
+                        <li class="flex items-start gap-1"><span class="text-teal-400">▹</span> Integración nativa de agentes con Semantic Kernel</li>
+                        <li class="flex items-start gap-1"><span class="text-teal-400">▹</span> Flujos conversacionales con control estricto de contexto</li>
+                        <li class="flex items-start gap-1"><span class="text-teal-400">▹</span> Extracción analítica y mapeo automatizado de lógica</li>
+                    </ul>
+                </div>
+                <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-800 text-[10px] font-mono text-gray-400">
+                    <span class="bg-[#16223F] px-2 py-0.5 rounded">Semantic Kernel</span>
+                    <span class="bg-[#16223F] px-2 py-0.5 rounded">C#</span>
+                    <span class="bg-[#16223F] px-2 py-0.5 rounded">Azure OpenAI</span>
+                    <span class="bg-[#16223F] px-2 py-0.5 rounded">Ollama</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="py-20 border-t border-gray-900">
+    <div class="max-w-4xl mx-auto px-4">
+        <h3 class="font-mono text-xs tracking-widest text-teal-400 uppercase mb-2">04. Competencias</h3>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-12">Skills & Expertise</h2>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+            <div>
+                <h4 class="text-sm font-mono text-white font-semibold uppercase tracking-wider mb-4 border-b border-gray-800 pb-2 flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 bg-teal-400 rounded-full"></span> Core Backend
+                </h4>
+                <div class="flex flex-wrap gap-1.5">
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">C#</span>
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">.NET Core</span>
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">ASP.NET Core</span>
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">API REST</span>
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">Java / Spring</span>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-sm font-mono text-white font-semibold uppercase tracking-wider mb-4 border-b border-gray-800 pb-2 flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 bg-blue-400 rounded-full"></span> Architecture
+                </h4>
+                <div class="flex flex-wrap gap-1.5">
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">Clean Architecture</span>
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">SOLID</span>
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">DDD</span>
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">Design Patterns</span>
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">CQRS</span>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-sm font-mono text-white font-semibold uppercase tracking-wider mb-4 border-b border-gray-800 pb-2 flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 bg-purple-400 rounded-full"></span> AI & Innovation
+                </h4>
+                <div class="flex flex-wrap gap-1.5">
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">Semantic Kernel</span>
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">Spec-Driven Dev</span>
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">AI Engineering</span>
+                    <span class="text-xs bg-[#0D1527] border border-gray-800 text-gray-300 px-2.5 py-1 rounded-md">LLM Contexts</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
