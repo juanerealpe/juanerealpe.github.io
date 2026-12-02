@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PortfolioWasm")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8e8f7b88d66f9369beaefff81c88918ca17d5e4a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1924e73c7483fe31316b518a93ef7cca713313e3")]
 [assembly: System.Reflection.AssemblyProductAttribute("PortfolioWasm")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PortfolioWasm")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

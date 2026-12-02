@@ -1,15 +1,15 @@
 {
   "mainAssemblyName": "PortfolioWasm",
   "resources": {
-    "hash": "sha256-5lNc0zUTDCeixs99rTl7/S28TI/XvIlNZumkYQzMZIk=",
+    "hash": "sha256-ArawI7Qr1ZTX5xXeAKw7Capg++iAo8xJd6M1VRIymqg=",
     "jsModuleNative": {
-      "dotnet.native.js": "sha256-6mDkQm8wcqsePLieS1uDjmZJGTlxyzuaoKrjt7Rlztk="
+      "dotnet.native.js": "sha256-1DK+nm58uZjvv7U2c/UlUp1zFjeBZnqXHFHBX/W1igo="
     },
     "jsModuleRuntime": {
-      "dotnet.runtime.js": "sha256-/ufyjqAhbAZHrYxFtFKyyZx5KOM7Nxnmq4cZrWMYk8I="
+      "dotnet.runtime.js": "sha256-aa75BhVU2iAzc0Nj93nvwfQ2raXDjiW4VBNfRLHRJgM="
     },
     "wasmNative": {
-      "dotnet.native.wasm": "sha256-qR9kvxpEvxj7TYOpJNt6rsgTn3ir9q+4nBKQBSHAgNM="
+      "dotnet.native.wasm": "sha256-nuafJqZB4VQTUYFCIRJ7Km/BqoRcArOifoPpa1cW/Mk="
     },
     "icu": {
       "icudt_CJK.dat": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -209,10 +209,10 @@
       "mscorlib.wasm": "sha256-OmTGouRNx6WSUuId/voXk3BdmUBjMaPhBmzCV5Ou50U=",
       "netstandard.wasm": "sha256-F85o3B9rvmQY3Fqw2NA9m0s3ClnaV52mai+2TPXGYOQ=",
       "System.Private.CoreLib.wasm": "sha256-IG8eU8RA+sth9u5bXJUd+dGj2XuUViwhA9FS6a3GZOw=",
-      "PortfolioWasm.wasm": "sha256-TO+2TooyDo1KppvEjRnjxvwgQo/NiHRAmS1tstCENv4="
+      "PortfolioWasm.wasm": "sha256-bn2o1cCUBtGkcBmc6jK0SLlpEa5f9cWOXP8e+HPqbvE="
     },
     "pdb": {
-      "PortfolioWasm.pdb": "sha256-pZ7BSnvhvAbMiZIqmPMgjKxgmpmNagIi9ncXMEqW+No="
+      "PortfolioWasm.pdb": "sha256-V7TZNAp5ucACaR2C2j/4NETT3gccsTGPOyDBUlKccZA="
     }
   },
   "cacheBootResources": true,
