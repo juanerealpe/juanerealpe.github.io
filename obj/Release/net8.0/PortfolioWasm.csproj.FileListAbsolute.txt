@@ -623,12 +623,12 @@ C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\bin\Release\net8.0\_framework\b
 C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\scopedcss\scopedcss.cache
 C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\wasm-bootjson-build.stamp
 C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\wasm-bootjson-build.complete.stamp
-C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\jxygjpn876-{0}-43i9wwpali-43i9wwpali.gz
+C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\jxygjpn876-{0}-sr2wss6pcq-sr2wss6pcq.gz
 C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\ap2y0fxdds-{0}-rc9ck9d12p-rc9ck9d12p.gz
 C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\lo1dr9jvdp-{0}-o1vs1gmc7n-o1vs1gmc7n.gz
 C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\7juz46y65v-{0}-1ej1qn49tc-1ej1qn49tc.gz
 C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\c8m87wutvk-{0}-vh8ee7qclm-vh8ee7qclm.gz
 C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\aj6tvdd1bp-{0}-kmtplq1blt-kmtplq1blt.gz
 C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\ugnom5j8s1-{0}-atocy7sdi9-atocy7sdi9.gz
-C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\ib5k3df0rn-{0}-j4hjk9ujw9-j4hjk9ujw9.gz
-C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\xu9dzx68iz-{0}-viwwhd1igg-viwwhd1igg.gz
+C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\ib5k3df0rn-{0}-4bye48zohq-4bye48zohq.gz
+C:\JEAL\PRJ\svnjuanerealpe\juanerealpe.github.io\obj\Release\net8.0\compressed\xu9dzx68iz-{0}-5xicnm8xf2-5xicnm8xf2.gz
