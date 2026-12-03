@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "PortfolioWasm",
   "resources": {
-    "hash": "sha256-92d9Ep4avcOa7wH/orww1TddvrJoxJc6RWml5e/QnBw=",
+    "hash": "sha256-kkJDwS+LX/8HjsE31w4cGKxk/ALrRTG/3e7uH3/WQTo=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-1DK+nm58uZjvv7U2c/UlUp1zFjeBZnqXHFHBX/W1igo="
     },
@@ -47,7 +47,7 @@
       "System.Text.Json.wasm": "sha256-jOWvTDNdtgMV7KlJRc4nS1dF0CaquHfskf2NWfdxvIc=",
       "System.Text.RegularExpressions.wasm": "sha256-Iuwfx2mjyD1d8ATm+NeklN5dh2Mm0Pxiv+9jhs5zeNQ=",
       "System.Private.CoreLib.wasm": "sha256-sW6RgGWMFFaxLRVHpELoAqcNMkspnGqh2mdG0nEcUKA=",
-      "PortfolioWasm.wasm": "sha256-bn2o1cCUBtGkcBmc6jK0SLlpEa5f9cWOXP8e+HPqbvE="
+      "PortfolioWasm.wasm": "sha256-MIz83chaqY79Ia15oUPmg0DqKEtFnnOmsPXvHXxKxrE="
     }
   },
   "cacheBootResources": true,
